@@ -1,0 +1,6 @@
+---
+- name: Configure Linux web servers
+  hosts: webservers
+  become: true
+  roles:
+    - webserver

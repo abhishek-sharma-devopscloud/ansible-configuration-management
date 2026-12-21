@@ -1,0 +1,5 @@
+inventory/hosts.ini
+*.retry
+.vault_pass
+.env
+__pycache__/
